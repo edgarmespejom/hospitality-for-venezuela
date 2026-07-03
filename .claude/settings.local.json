@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "mcp__plugin_figma_figma__get_metadata",
+      "mcp__plugin_figma_figma__generate_figma_design",
+      "Bash(open \"http://localhost:3000/#figmacapture=bd75577d-e486-4863-a976-d791d762aded&figmaendpoint=https%3A%2F%2Fmcp.figma.com%2Fmcp%2Fcapture%2Fbd75577d-e486-4863-a976-d791d762aded%2Fsubmit&figmadelay=1000\")",
+      "mcp__plugin_figma_figma__get_screenshot",
+      "mcp__plugin_figma_figma__get_design_context",
+      "Bash(python3 -c \"from PIL import Image; img=Image.open\\('public/logo.png'\\); print\\(img.size\\)\")",
+      "Bash(sips -g pixelWidth -g pixelHeight public/logo.png)",
+      "Bash(python3 -)",
+      "Bash(ls /private/tmp/claude-501/-Users-edgarmespejo-Documents-Claude-Hospitality-for-Venezuela/522e78f8-d8ba-4449-b531-deec18b2abd7/scratchpad/ 2>/dev/null || ls ~/Downloads/ | head -5)",
+      "Bash(find /var/folders -name \"*.png\" -newer \"/Users/edgarmespejo/Documents/Claude/Hospitality for Venezuela/public/logo-icon.png\" 2>/dev/null | head -5)",
+      "Bash(python3 -c ' *)",
+      "Bash(zip -r ~/Desktop/hospitality-for-venezuela.zip out/)",
+      "Bash(npx vercel *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
